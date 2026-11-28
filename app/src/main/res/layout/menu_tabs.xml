@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/menuTabs"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:layout_marginLeft="8dp"
+    android:layout_marginTop="8dp"
+    android:layout_marginRight="8dp">
+
+    <TextView
+        android:id="@+id/tabProjects"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_gravity="center"
+        android:text="Проекты"
+        android:textSize="18sp"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="8dp"/>
+
+    <TextView
+        android:id="@+id/tabAchievements"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_gravity="center"
+        android:text="Достижения"
+        android:textSize="18sp"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="8dp"/>
+
+    <TextView
+        android:id="@+id/tabPhoto"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_gravity="center"
+        android:text="Фото"
+        android:textSize="18sp"
+        android:clickable="true"
+        android:focusable="true"
+        android:padding="8dp"/>
+
+</LinearLayout>
